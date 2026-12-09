@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Boyang Wang PhD in Accounting</title>
+<meta name="description" content="Boyang Wang is a PhD Candidate in Accounting at Essex Business School, University of Essex. His research examines AI, Large Language Models, corporate disclosure, and capital markets.">
+<title>Boyang Wang | PhD Candidate in Accounting</title>
 <style>
   :root {
     --primary: #1a3a5c;
@@ -73,6 +74,8 @@
   }
 
   .about-text { font-size: 0.97rem; color: var(--text); max-width: 820px; }
+  .about-text p { margin-bottom: 0.85rem; }
+  .about-text p:last-of-type { margin-bottom: 0; }
   .about-text .supervisors {
     margin-top: 1rem; padding: 0.9rem 1.2rem;
     background: var(--card-bg); border: 1px solid var(--border);
@@ -83,7 +86,7 @@
   .about-text .supervisors ul { list-style: none; padding: 0; }
   .about-text .supervisors ul li { margin-bottom: 0.2rem; }
 
-  .interests-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+  .interests-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; }
   .interest-card {
     background: var(--card-bg); border: 1px solid var(--border);
     border-radius: 8px; padding: 1rem 1.2rem;
@@ -104,7 +107,14 @@
   .paper-card .paper-label.mres { background: #e8f5e9; color: #2e7d32; }
   .paper-card h3 { font-size: 1rem; font-weight: 700; color: var(--primary); margin-bottom: 0.3rem; }
   .paper-card .paper-status { font-size: 0.82rem; color: var(--muted); margin-bottom: 0.7rem; font-style: italic; }
-  .paper-card p { font-size: 0.9rem; color: #444; }
+  .paper-card p { font-size: 0.9rem; color: #444; margin-bottom: 0.7rem; }
+  .paper-card p:last-child { margin-bottom: 0; }
+  .paper-intro { margin-bottom: 0.9rem; }
+  .paper-stages { display: grid; grid-template-columns: 1fr; gap: 0.7rem; margin: 0.9rem 0; }
+  .paper-stage { background: #f7f9fc; border: 1px solid var(--border); border-radius: 6px; padding: 0.85rem 1rem; }
+  .paper-stage strong { display: block; color: var(--primary); margin-bottom: 0.2rem; font-size: 0.88rem; }
+  .paper-stage p { margin: 0; font-size: 0.86rem; }
+  .paper-contribution { margin-top: 0.8rem; }
 
   .conf-item {
     background: var(--card-bg); border: 1px solid var(--border);
@@ -139,11 +149,6 @@
   .edu-body ul { padding-left: 1.2rem; font-size: 0.88rem; color: #444; }
   .edu-body ul li { margin-bottom: 0.2rem; }
 
-  .teach-item { margin-bottom: 1.2rem; }
-  .teach-item h3 { font-size: 0.98rem; font-weight: 700; color: var(--primary); }
-  .teach-item .teach-meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 0.4rem; }
-  .teach-item ul { padding-left: 1.2rem; font-size: 0.88rem; color: #444; }
-  .teach-item ul li { margin-bottom: 0.2rem; }
 
   .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
   .skill-group h4 { font-size: 0.85rem; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 0.5rem; }
@@ -177,6 +182,8 @@
     .hero-text h1 { font-size: 1.7rem; }
     .edu-item { flex-direction: column; gap: 0.3rem; }
     .edu-year { text-align: left; }
+    .conf-item, .blog-card { flex-direction: column; gap: 0.6rem; }
+    .conf-date { min-width: 0; align-self: flex-start; }
   }
 </style>
 </head>
@@ -186,12 +193,11 @@
   <span class="nav-brand">Boyang Wang</span>
   <ul>
     <li><a href="#about">About</a></li>
-    <li><a href="#research">Research</a></li>
-    <li><a href="#papers">Papers</a></li>
+    <li><a href="#research">Research Interests</a></li>
+    <li><a href="#papers">Working Papers</a></li>
     <li><a href="#conferences">Conferences</a></li>
     <li><a href="#awards">Awards</a></li>
     <li><a href="#education">Education</a></li>
-    <li><a href="#teaching">Teaching</a></li>
     <li><a href="#blog">Blog</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -207,9 +213,9 @@
       <p class="location">&#128205; Colchester, Essex, UK</p>
       <div class="hero-links">
         <a href="mailto:bw21582@essex.ac.uk">&#9993; bw21582@essex.ac.uk</a>
-        <a href="https://www.linkedin.com/in/-bw21582-wangb39108/" target="_blank">&#128101; LinkedIn</a>
-        <a href="https://www.essex.ac.uk/people/WANGB39108/Boyang-Wang" target="_blank">&#127760; Website</a>
-        <a class="cv-btn" href="CV.pdf" target="_blank" download>&#128196; Download CV</a>
+        <a href="https://www.linkedin.com/in/-bw21582-wangb39108/" target="_blank" rel="noopener noreferrer">&#128101; LinkedIn</a>
+        <a href="https://www.essex.ac.uk/people/WANGB39108/Boyang-Wang" target="_blank" rel="noopener noreferrer">&#127760; Essex Profile</a>
+        <a class="cv-btn" href="CV.pdf" target="_blank" rel="noopener noreferrer" download>&#128196; Download CV</a>
       </div>
     </div>
   </div>
@@ -221,28 +227,43 @@
   <section id="about">
     <h2>About</h2>
     <div class="about-text">
-      <p>I am a PhD Candidate in Accounting at Essex Business School, University of Essex, with a strong interest in the applications of Artificial Intelligence (AI) and Machine Learning (ML) in accounting and financial analysis. My research investigates how AI is transforming corporate disclosure practices, most notably through the concept of <strong>Algorithmic Disclosure Management</strong>, which explores whether corporate managers strategically adapt language to influence algorithmic readers such as LLMs. I also study AI-driven changes in financial reporting quality and NLP-based textual analysis of annual reports. I hold a First Class Honours BSc in Accounting and Finance from the University of Essex.</p>
-  <div class="supervisors">
-  <strong>Supervisors</strong>
-  <ul>
-    <li><a href="https://www.essex.ac.uk/people/GAIAS77401/silvia-gaia" target="_blank">Prof. Silvia Gaia</a> — Essex Business School, University of Essex</li>
-    <li><a href="https://www.essex.ac.uk/people/AGYEI34303/Henry-Agyei-Boapeah" target="_blank">Prof. Henry Agyei-Boapeah</a> — Essex Business School, University of Essex</li>
-    <li><a href="https://research-portal.uea.ac.uk/en/persons/ricardo-malagueno-de-santana/" target="_blank">Dr. Ricardo Malagueno De Santana</a> — University of East Anglia (former)</li>
-    <li><a href="https://fbm.bnbu.edu.cn/acct_en/faculty/faculty.htm#/alanhlan/en" target="_blank">Dr. Hao Lan</a> — Beijing Normal University at Zhuhai (former)</li>
-  </ul>
-</div>
-</div>
-</section>
+      <p>I am a PhD Candidate in Accounting at Essex Business School, University of Essex. My research explores how artificial intelligence (AI), particularly Large Language Models (LLMs), is transforming firms’ disclosure decisions and the production, processing, and evaluation of corporate information.</p>
+      <p>My research examines how firms respond to the emergence and diffusion of AI, how corporate AI adoption and exposure can be measured, and how AI-driven changes reshape corporate disclosure and capital markets. I am particularly interested in the strategic implications of AI-mediated information processing for corporate reporting and financial markets.</p>
+      <p>Methodologically, I combine archival accounting research, econometric analysis, and computational text analysis, with a particular focus on Chinese listed firms and emerging capital markets.</p>
+      <div class="supervisors">
+        <strong>Supervisors</strong>
+        <ul>
+          <li><a href="https://www.essex.ac.uk/people/AGYEI34303/Henry-Agyei-Boapeah" target="_blank" rel="noopener noreferrer">Prof. Henry Agyei-Boapeah</a> — Essex Business School, University of Essex</li>
+          <li><a href="https://www.essex.ac.uk/people/GAIAS77401/silvia-gaia" target="_blank" rel="noopener noreferrer">Prof. Silvia Gaia</a> — Essex Business School, University of Essex</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
   <!-- RESEARCH INTERESTS -->
   <section id="research">
     <h2>Research Interests</h2>
     <div class="interests-grid">
-      <div class="interest-card"><strong>Algorithmic Disclosure</strong>How managers adapt language for AI/LLM readers</div>
-      <div class="interest-card"><strong>NLP &amp; Textual Analysis</strong>Large-scale analysis of corporate annual reports</div>
-      <div class="interest-card"><strong>AI in Financial Reporting</strong>AI-driven changes in disclosure quality and tone</div>
-      <div class="interest-card"><strong>Causal Inference</strong>Difference-in-Differences and panel econometrics</div>
-      <div class="interest-card"><strong>Emerging Markets</strong>Chinese A-listed firms and financial disclosure</div>
+      <div class="interest-card">
+        <strong>AI, LLMs &amp; Corporate Behaviour</strong>
+        Examining how the emergence and diffusion of AI and Large Language Models affect firms’ decision-making, organisational practices, financial reporting, and disclosure strategies.
+      </div>
+      <div class="interest-card">
+        <strong>Measurement of Corporate AI Adoption &amp; Exposure</strong>
+        Developing and evaluating firm-level measures of AI adoption and exposure, including empirical proxies that capture firms’ use of AI and their sensitivity to AI-related technological change.
+      </div>
+      <div class="interest-card">
+        <strong>Algorithmic Disclosure Management</strong>
+        Investigating whether and how firms strategically adapt the linguistic form of corporate disclosures to influence AI-based information intermediaries and LLM assessments.
+      </div>
+      <div class="interest-card">
+        <strong>Market &amp; Economic Consequences of AI Shocks</strong>
+        Studying how changes in AI capabilities and adoption costs affect corporate decisions, information asymmetry, analyst forecasts, investor behaviour, and capital market outcomes.
+      </div>
+      <div class="interest-card">
+        <strong>Textual Analysis in Accounting &amp; Finance</strong>
+        Applying computational text analysis, Natural Language Processing (NLP), and LLMs to financial reporting, including the measurement of disclosure tone, readability, textual similarity, forward-looking content, and information quality.
+      </div>
     </div>
   </section>
 
@@ -252,9 +273,25 @@
 
     <div class="paper-card">
       <span class="paper-label">WP1</span>
-      <h3>Writing for Machines: Algorithmic Accommodation in Corporate Disclosure</h3>
-      <p class="paper-status">In preparation</p>
-      <p>This paper investigates whether corporate managers strategically adapt disclosure language to influence algorithmic readers, particularly Large Language Models (LLMs) such as ChatGPT and DeepSeek. I introduce the concept of <em>Algorithmic Disclosure Management</em> and construct a novel <em>LLM-Targeting Score</em> that aggregates three measurable dimensions: structural prompt-like features, sentiment optimisation features, and embedding alignment with LLM-preferred prototypes.</p>
+      <h3>Writing for Machines: Algorithmic Disclosure Management in Chinese Capital Markets in the Age of Generative AI</h3>
+      <p class="paper-status">Work in Progress</p>
+      <p class="paper-intro">This study investigates whether corporate managers strategically adapt the linguistic form of financial disclosures to influence assessments generated by Large Language Models (LLMs), as AI systems become increasingly integrated into financial information processing. It introduces <em>Algorithmic Disclosure Management (ADM)</em>, defined as the strategic optimisation of disclosure language to improve machine-generated assessments while holding the underlying propositional content constant.</p>
+      <p>Using Chinese A-share listed firms over FY2019–FY2025, the study develops a three-stage empirical framework:</p>
+      <div class="paper-stages">
+        <div class="paper-stage">
+          <strong>Stage 1 — Abnormal LLM Ratings (ALR)</strong>
+          <p>Benchmarks standalone LLM assessments of corporate fundamental quality against observable financial, operating, and governance characteristics. The residual component captures abnormal LLM ratings not explained by observable fundamentals.</p>
+        </div>
+        <div class="paper-stage">
+          <strong>Stage 2 — LLM Form Effects (FE)</strong>
+          <p>Uses paired comparisons between original MD&amp;A disclosures and semantic-preserving neutral rewrites to isolate the effect of linguistic presentation on LLM assessments and earnings forecasts, holding disclosed content as constant as possible.</p>
+        </div>
+        <div class="paper-stage">
+          <strong>Stage 3 — Algorithmic Disclosure Management (ADM)</strong>
+          <p>Exploits the 20 January 2025 release of DeepSeek-R1 as a quasi-natural shock to AI inference costs and technical barriers. The analysis examines whether firms with greater predetermined machine-reader exposure and stronger reporting incentives increase machine-responsive disclosure practices.</p>
+        </div>
+      </div>
+      <p class="paper-contribution">The study also examines whether form-driven LLM forecasts contain value-relevant information or introduce forecast distortion, and explores differences between LLM assessments, sell-side analyst forecasts, and short-window market reactions.</p>
     </div>
 
     <div class="paper-card">
@@ -322,14 +359,14 @@
     <h2>Education</h2>
 
     <div class="edu-item">
-      <div class="edu-year">2024 – 2029<br>(in progress)</div>
+      <div class="edu-year">2024 – Present<br>(in progress)</div>
       <div class="edu-body">
         <h3>Doctor of Philosophy (PhD) — Accounting</h3>
         <p class="inst">Essex Business School, University of Essex, Colchester, UK</p>
         <ul>
-          <li>Research focus: Application of AI and ML in accounting and finance</li>
-          <li>Key themes: algorithmic accommodation in corporate disclosure, AI-driven changes in financial reporting, NLP-based textual analysis of annual reports</li>
-          <li>Advanced methods: stochastic processes, statistical inference, measure theory (real analysis), Difference-in-Differences causal inference</li>
+          <li>Research focus: AI, Large Language Models, corporate disclosure, and capital markets</li>
+          <li>Key themes: corporate AI adoption and exposure, Algorithmic Disclosure Management, and AI-related market consequences</li>
+          <li>Research methods: panel econometrics and computational text analysis</li>
         </ul>
       </div>
     </div>
@@ -360,58 +397,33 @@
     </div>
   </section>
 
-  <!-- TEACHING -->
-  <section id="teaching">
-    <h2>Teaching Experience</h2>
-    <div class="teach-item">
-      <h3>Undergraduate Teaching Support — Accounting Modules</h3>
-      <p class="teach-meta">Guangdong University of Foreign Studies, Guangzhou, China &middot; 2021 – 2023</p>
-      <ul>
-        <li>Provided in-class support for undergraduate modules including Fundamentals of Management Accounting and Statistics</li>
-        <li>Led structured revision sessions covering cost behaviour, budgeting, and variance analysis</li>
-        <li>Adapted explanations to varying levels of student understanding; comfortable with active learning and interactive seminar delivery</li>
-      </ul>
-    </div>
-  </section>
 
   <!-- SKILLS -->
   <section id="skills">
     <h2>Skills &amp; Tools</h2>
     <div class="skills-grid">
       <div class="skill-group">
-        <h4>Programming</h4>
+        <h4>Programming Languages</h4>
         <div class="skill-tags">
-          <span class="tag">Python</span><span class="tag">R</span><span class="tag">Stata</span><span class="tag">LaTeX</span>
+          <span class="tag">Stata</span><span class="tag">R</span><span class="tag">Python</span>
         </div>
       </div>
       <div class="skill-group">
-        <h4>Python Libraries</h4>
+        <h4>Mathematical Foundations</h4>
         <div class="skill-tags">
-          <span class="tag">NLTK</span><span class="tag">HuggingFace</span><span class="tag">pandas</span><span class="tag">Transformers</span>
+          <span class="tag">Calculus</span><span class="tag">Linear Algebra</span><span class="tag">Probability</span><span class="tag">Statistics</span>
         </div>
       </div>
       <div class="skill-group">
-        <h4>LLMs &amp; NLP</h4>
+        <h4>Economics &amp; Econometrics</h4>
         <div class="skill-tags">
-          <span class="tag">LLaMA-3</span><span class="tag">DeepSeek R1</span><span class="tag">Mistral 7B</span><span class="tag">OpenAI API</span>
+          <span class="tag">Econometrics</span><span class="tag">Applied Econometrics</span><span class="tag">Panel Data Methods</span>
         </div>
       </div>
       <div class="skill-group">
-        <h4>Econometrics</h4>
+        <h4>Computer Science</h4>
         <div class="skill-tags">
-          <span class="tag">DiD</span><span class="tag">Panel Data</span><span class="tag">fixest</span><span class="tag">lfe</span>
-        </div>
-      </div>
-      <div class="skill-group">
-        <h4>Data Sources</h4>
-        <div class="skill-tags">
-          <span class="tag">EDGAR/SEC</span><span class="tag">Compustat</span><span class="tag">CRSP</span><span class="tag">I/B/E/S</span><span class="tag">CSMAR</span>
-        </div>
-      </div>
-      <div class="skill-group">
-        <h4>Languages</h4>
-        <div class="skill-tags">
-          <span class="tag">English (Fluent)</span><span class="tag">Mandarin (Native)</span>
+          <span class="tag">Machine Learning</span><span class="tag">Natural Language Processing (NLP)</span>
         </div>
       </div>
     </div>
@@ -423,7 +435,7 @@
     <div class="blog-card">
       <div class="blog-date">19 May<br>2026</div>
       <div class="blog-body">
-        <h4><a href="https://www.essex.ac.uk/blog/posts/2026/05/19/when-culture-shapes-corporate-sustainability" target="_blank">When Culture Shapes Corporate Sustainability</a></h4>
+        <h4><a href="https://www.essex.ac.uk/blog/posts/2026/05/19/when-culture-shapes-corporate-sustainability" target="_blank" rel="noopener noreferrer">When Culture Shapes Corporate Sustainability</a></h4>
         <p class="blog-source">University of Essex Official Blog</p>
         <p>An accessible discussion of how regional culture — religiosity and political ideology — shapes corporate ESG performance in the United States, based on my MRes dissertation research.</p>
       </div>
@@ -440,11 +452,11 @@
       </div>
       <div class="contact-item">
         <div class="label">LinkedIn</div>
-        <a href="https://www.linkedin.com/in/-bw21582-wangb39108/" target="_blank">linkedin.com/in/-bw21582-wangb39108</a>
+        <a href="https://www.linkedin.com/in/-bw21582-wangb39108/" target="_blank" rel="noopener noreferrer">linkedin.com/in/-bw21582-wangb39108</a>
       </div>
       <div class="contact-item">
         <div class="label">Affiliation</div>
-        <a href="https://www.essex.ac.uk/departments/essex-business-school" target="_blank">Essex Business School, University of Essex</a>
+        <a href="https://www.essex.ac.uk/departments/essex-business-school" target="_blank" rel="noopener noreferrer">Essex Business School, University of Essex</a>
       </div>
       <div class="contact-item">
         <div class="label">Location</div>
